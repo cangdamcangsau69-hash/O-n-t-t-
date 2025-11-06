@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oẳn Tù Tì — Gia Linh (Full screen)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Splash intro -->
+  <div id="splash" class="splash">
+    <div class="splash-inner">
+      <h1>Chào mừng đến với Oẳn Tù Tì 🎮</h1>
+      <p>Game của <strong>Gia Linh</strong></p>
+      <div class="loader">Bắt đầu trong <span id="splash-count">3</span>...</div>
+      <button id="skipBtn" class="btn small">Bỏ qua</button>
+    </div>
+  </div>
+
+  <!-- Main full-screen game -->
+  <div id="game" class="game">
+    <header class="topbar">
+      <div class="title">🎮 Oẳn Tù Tì — Gia Linh</div>
+      <div class="controls">
+        <button id="soundToggle" class="btn">Bật âm thanh</button>
+        <button id="fsToggle" class="btn alt">Toàn màn hình</button>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="card">
+        <div class="left-panel">
+          <div class="info">
+            <div class="label">Bạn</div>
+            <div id="userPick" class="pick">—</div>
+          </div>
+        </div>
+
+        <div class="middle-panel">
+          <h2 id="result" class="result">Chờ lựa chọn...</h2>
+
+          <div class="choices">
+            <button class="choice" data-choice="keo">✌️ Kéo</button>
+            <button class="choice" data-choice="bua">✊ Búa</button>
+            <button class="choice" data-choice="bao">🖐️ Bao</button>
+          </div>
+
+          <div class="bottom-controls">
+            <button id="playAgain" class="btn alt">Chơi lại</button>
+          </div>
+        </div>
+
+        <div class="right-panel">
+          <div class="info">
+            <div class="label">Máy</div>
+            <div id="botPick" class="pick">—</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">Chơi vui, chia sẻ cho bạn bè nhé! 💫</footer>
+  </div>
+
+  <!-- confetti canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- bg music (free sample) -->
+  <audio id="bg-music" loop crossorigin="anonymous">
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_5f671a1d3e.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
